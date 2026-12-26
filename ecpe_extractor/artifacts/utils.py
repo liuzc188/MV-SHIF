@@ -133,7 +133,7 @@ def extract_emotion_cause_pairs(batch, model, tokenizer, emo_dictionary):
 
     # Predict causes
     for idx_emo in predicted_emotions:
-        f_query = clause_list[idx_emo] + 'The cause of event happening is:'
+        f_query = clause_list[idx_emo] + '发生的原因是'
         f_query = ' '.join(f_query).split(' ')
         f_qa = ['[CLS]'] + f_query + ['[SEP]'] + document
         f_qa = tokenizer.convert_tokens_to_ids([w.lower() if w not in ['[CLS]', '[SEP]'] else w for w in f_qa])

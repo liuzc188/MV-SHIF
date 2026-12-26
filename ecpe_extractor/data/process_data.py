@@ -150,8 +150,8 @@ def processData():
                 b_c_query_answer = [[0] * doc_len]
                 b_e_query_answer = []
                 f_c_query_answer = []
-                f_query_len_list = [8]
-                b_query_len_list = [8]
+                f_query_len_list = [len(forward_query_list[0][0])]
+                b_query_len_list = [len(backward_query_list[0][0])]
                 sentiment_query_list = []
                 sentiment_answer_list = []
 
